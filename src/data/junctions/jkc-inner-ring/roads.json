@@ -1,0 +1,43 @@
+{
+  "primary": [
+    {
+      "name": "JKC Road",
+      "type": "Primary",
+      "width": 7,
+      "lanes": 2,
+      "median": true,
+      "footpath": true,
+      "streetLights": 28,
+      "trafficSignals": 5,
+      "surfaceCondition": "Excellent",
+      "speedLimit": 40
+    },
+    {
+      "name": "Inner Ring Road",
+      "type": "Primary",
+      "width": 7,
+      "lanes": 2,
+      "median": false,
+      "footpath": true,
+      "streetLights": 13,
+      "trafficSignals": 6,
+      "surfaceCondition": "Excellent",
+      "speedLimit": 50
+    }
+  ],
+  "secondary": [
+    {
+      "name": "Lakshmipuram Road",
+      "type": "Secondary",
+      "width": 4.9,
+      "lanes": 1,
+      "median": false,
+      "footpath": true,
+      "streetLights": 10,
+      "trafficSignals": 1,
+      "surfaceCondition": "Good",
+      "speedLimit": 40
+    }
+  ],
+  "junctionName": "JKC Road-Inner Ring Road"
+}

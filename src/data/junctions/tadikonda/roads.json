@@ -1,0 +1,43 @@
+{
+  "primary": [
+    {
+      "name": "Tadikonda Main Road",
+      "type": "Primary",
+      "width": 8,
+      "lanes": 2,
+      "median": true,
+      "footpath": true,
+      "streetLights": 29,
+      "trafficSignals": 4,
+      "surfaceCondition": "Fair",
+      "speedLimit": 40
+    },
+    {
+      "name": "Guntur Road",
+      "type": "Primary",
+      "width": 8,
+      "lanes": 2,
+      "median": false,
+      "footpath": true,
+      "streetLights": 21,
+      "trafficSignals": 3,
+      "surfaceCondition": "Fair",
+      "speedLimit": 60
+    }
+  ],
+  "secondary": [
+    {
+      "name": "Narasaraopet Road",
+      "type": "Secondary",
+      "width": 5.6,
+      "lanes": 1,
+      "median": false,
+      "footpath": false,
+      "streetLights": 6,
+      "trafficSignals": 1,
+      "surfaceCondition": "Good",
+      "speedLimit": 40
+    }
+  ],
+  "junctionName": "Tadikonda Junction"
+}

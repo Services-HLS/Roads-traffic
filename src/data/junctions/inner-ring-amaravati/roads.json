@@ -1,0 +1,55 @@
+{
+  "primary": [
+    {
+      "name": "Inner Ring Road",
+      "type": "Primary",
+      "width": 11,
+      "lanes": 3,
+      "median": true,
+      "footpath": true,
+      "streetLights": 30,
+      "trafficSignals": 3,
+      "surfaceCondition": "Good",
+      "speedLimit": 40
+    },
+    {
+      "name": "Amaravati Road",
+      "type": "Primary",
+      "width": 11,
+      "lanes": 3,
+      "median": false,
+      "footpath": true,
+      "streetLights": 16,
+      "trafficSignals": 4,
+      "surfaceCondition": "Excellent",
+      "speedLimit": 50
+    }
+  ],
+  "secondary": [
+    {
+      "name": "Chillies Junction Road",
+      "type": "Secondary",
+      "width": 7.7,
+      "lanes": 2,
+      "median": false,
+      "footpath": true,
+      "streetLights": 11,
+      "trafficSignals": 0,
+      "surfaceCondition": "Fair",
+      "speedLimit": 30
+    },
+    {
+      "name": "PNB Road",
+      "type": "Secondary",
+      "width": 7.7,
+      "lanes": 2,
+      "median": false,
+      "footpath": true,
+      "streetLights": 7,
+      "trafficSignals": 1,
+      "surfaceCondition": "Good",
+      "speedLimit": 40
+    }
+  ],
+  "junctionName": "Inner Ring Road-Amaravati Road (Chillies)"
+}

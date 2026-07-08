@@ -1,0 +1,124 @@
+{
+  "hospitals": [
+    {
+      "name": "Government General Hospital",
+      "latitude": 16.332792,
+      "longitude": 80.434583,
+      "distance": 402
+    }
+  ],
+  "schools": [
+    {
+      "name": "ZP High School",
+      "latitude": 16.337022,
+      "longitude": 80.435815,
+      "distance": 281
+    }
+  ],
+  "governmentOffices": [
+    {
+      "name": "RTO Office",
+      "latitude": 16.335031,
+      "longitude": 80.437944,
+      "distance": 808
+    },
+    {
+      "name": "Municipal Office",
+      "latitude": 16.334168,
+      "longitude": 80.434878,
+      "distance": 114
+    }
+  ],
+  "busStops": [
+    {
+      "name": "Main Bus Stop",
+      "latitude": 16.331323,
+      "longitude": 80.433887,
+      "distance": 532
+    },
+    {
+      "name": "Ring Road Stop",
+      "latitude": 16.334744,
+      "longitude": 80.435439,
+      "distance": 499
+    }
+  ],
+  "commercialAreas": [
+    {
+      "name": "Market Complex",
+      "latitude": 16.335359,
+      "longitude": 80.440594,
+      "distance": 629
+    }
+  ],
+  "petrolPumps": [
+    {
+      "name": "HP Petrol Pump",
+      "latitude": 16.330687,
+      "longitude": 80.441246,
+      "distance": 557
+    },
+    {
+      "name": "Indian Oil",
+      "latitude": 16.333775,
+      "longitude": 80.438797,
+      "distance": 475
+    }
+  ],
+  "metroStations": [
+    {
+      "name": "Metro Station Phase 1",
+      "latitude": 16.3321,
+      "longitude": 80.437322,
+      "distance": 411
+    }
+  ],
+  "parking": [
+    {
+      "name": "Municipal Parking",
+      "latitude": 16.334767,
+      "longitude": 80.436694,
+      "distance": 60
+    }
+  ],
+  "signalPoles": [
+    {
+      "name": "Signal Pole A",
+      "latitude": 16.335533,
+      "longitude": 80.437817,
+      "distance": 280
+    }
+  ],
+  "flyovers": [
+    {
+      "name": "Ring Road Flyover",
+      "latitude": 16.33275,
+      "longitude": 80.43733,
+      "distance": 352
+    }
+  ],
+  "pedestrianCrossings": [
+    {
+      "name": "Zebra Crossing North",
+      "latitude": 16.332114,
+      "longitude": 80.439828,
+      "distance": 94
+    }
+  ],
+  "policeStations": [
+    {
+      "name": "Traffic Police Station",
+      "latitude": 16.330867,
+      "longitude": 80.433875,
+      "distance": 333
+    }
+  ],
+  "fireStations": [
+    {
+      "name": "Fire Station Guntur",
+      "latitude": 16.334656,
+      "longitude": 80.435906,
+      "distance": 529
+    }
+  ]
+}

@@ -1,0 +1,77 @@
+{
+  "total": 6,
+  "working": 6,
+  "offline": 0,
+  "aiEnabled": 4,
+  "anprEnabled": 6,
+  "coveragePercent": 96.5,
+  "healthScore": 94.1,
+  "cameras": [
+    {
+      "id": "CAM-JKC-001",
+      "name": "Camera 1",
+      "latitude": 16.340027,
+      "longitude": 80.41971,
+      "status": "Online",
+      "aiEnabled": false,
+      "anprEnabled": true,
+      "direction": "North",
+      "coverage": 91.3
+    },
+    {
+      "id": "CAM-JKC-002",
+      "name": "Camera 2",
+      "latitude": 16.339232,
+      "longitude": 80.421071,
+      "status": "Online",
+      "aiEnabled": true,
+      "anprEnabled": true,
+      "direction": "West",
+      "coverage": 94.2
+    },
+    {
+      "id": "CAM-JKC-003",
+      "name": "Camera 3",
+      "latitude": 16.340188,
+      "longitude": 80.422056,
+      "status": "Online",
+      "aiEnabled": true,
+      "anprEnabled": true,
+      "direction": "South",
+      "coverage": 94.4
+    },
+    {
+      "id": "CAM-JKC-004",
+      "name": "Camera 4",
+      "latitude": 16.338738,
+      "longitude": 80.421207,
+      "status": "Online",
+      "aiEnabled": true,
+      "anprEnabled": true,
+      "direction": "West",
+      "coverage": 88.7
+    },
+    {
+      "id": "CAM-JKC-005",
+      "name": "Camera 5",
+      "latitude": 16.33772,
+      "longitude": 80.420161,
+      "status": "Online",
+      "aiEnabled": true,
+      "anprEnabled": true,
+      "direction": "West",
+      "coverage": 96.1
+    },
+    {
+      "id": "CAM-JKC-006",
+      "name": "Camera 6",
+      "latitude": 16.337608,
+      "longitude": 80.421966,
+      "status": "Online",
+      "aiEnabled": false,
+      "anprEnabled": true,
+      "direction": "West",
+      "coverage": 98.3
+    }
+  ]
+}

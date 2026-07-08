@@ -1,0 +1,190 @@
+{
+  "validationStatus": "Congestion Confirmed",
+  "lastValidated": "2026-07-07T10:30:00",
+  "images": [
+    {
+      "id": "img1",
+      "label": "North Approach CCTV",
+      "url": "/assets/images/cctv-placeholder-1.jpg"
+    },
+    {
+      "id": "img2",
+      "label": "South Approach CCTV",
+      "url": "/assets/images/cctv-placeholder-2.jpg"
+    },
+    {
+      "id": "img3",
+      "label": "East Approach CCTV",
+      "url": "/assets/images/cctv-placeholder-3.jpg"
+    },
+    {
+      "id": "img4",
+      "label": "West Approach CCTV",
+      "url": "/assets/images/cctv-placeholder-4.jpg"
+    }
+  ],
+  "detections": [
+    {
+      "id": "DET-0001",
+      "vehicleType": "Bus",
+      "detectedCars": 0,
+      "detectedBikes": 0,
+      "detectedTrucks": 0,
+      "detectedBus": 0,
+      "queue": 32,
+      "waitingTime": 5.6,
+      "confidence": 98.7,
+      "timestamp": "2026-07-07T10:30:00",
+      "cameraId": "CAM-001"
+    },
+    {
+      "id": "DET-0002",
+      "vehicleType": "Bike",
+      "detectedCars": 1,
+      "detectedBikes": 4,
+      "detectedTrucks": 2,
+      "detectedBus": 1,
+      "queue": 52,
+      "waitingTime": 7.3,
+      "confidence": 86.2,
+      "timestamp": "2026-07-07T10:52:00",
+      "cameraId": "CAM-006"
+    },
+    {
+      "id": "DET-0003",
+      "vehicleType": "Car",
+      "detectedCars": 2,
+      "detectedBikes": 3,
+      "detectedTrucks": 1,
+      "detectedBus": 0,
+      "queue": 77,
+      "waitingTime": 4,
+      "confidence": 84.4,
+      "timestamp": "2026-07-07T10:01:00",
+      "cameraId": "CAM-006"
+    },
+    {
+      "id": "DET-0004",
+      "vehicleType": "Car",
+      "detectedCars": 3,
+      "detectedBikes": 0,
+      "detectedTrucks": 1,
+      "detectedBus": 0,
+      "queue": 53,
+      "waitingTime": 3.4,
+      "confidence": 98.7,
+      "timestamp": "2026-07-07T10:23:00",
+      "cameraId": "CAM-027"
+    },
+    {
+      "id": "DET-0005",
+      "vehicleType": "Car",
+      "detectedCars": 2,
+      "detectedBikes": 0,
+      "detectedTrucks": 1,
+      "detectedBus": 0,
+      "queue": 13,
+      "waitingTime": 8.3,
+      "confidence": 86,
+      "timestamp": "2026-07-07T10:52:00",
+      "cameraId": "CAM-007"
+    },
+    {
+      "id": "DET-0006",
+      "vehicleType": "Bike",
+      "detectedCars": 3,
+      "detectedBikes": 3,
+      "detectedTrucks": 1,
+      "detectedBus": 1,
+      "queue": 47,
+      "waitingTime": 4.9,
+      "confidence": 98.5,
+      "timestamp": "2026-07-07T10:18:00",
+      "cameraId": "CAM-005"
+    },
+    {
+      "id": "DET-0007",
+      "vehicleType": "Bike",
+      "detectedCars": 1,
+      "detectedBikes": 1,
+      "detectedTrucks": 0,
+      "detectedBus": 0,
+      "queue": 51,
+      "waitingTime": 8.9,
+      "confidence": 91,
+      "timestamp": "2026-07-07T10:38:00",
+      "cameraId": "CAM-003"
+    },
+    {
+      "id": "DET-0008",
+      "vehicleType": "Bus",
+      "detectedCars": 3,
+      "detectedBikes": 1,
+      "detectedTrucks": 1,
+      "detectedBus": 1,
+      "queue": 65,
+      "waitingTime": 5.1,
+      "confidence": 88.9,
+      "timestamp": "2026-07-07T10:49:00",
+      "cameraId": "CAM-023"
+    },
+    {
+      "id": "DET-0009",
+      "vehicleType": "Bus",
+      "detectedCars": 2,
+      "detectedBikes": 3,
+      "detectedTrucks": 1,
+      "detectedBus": 1,
+      "queue": 43,
+      "waitingTime": 5.1,
+      "confidence": 97.7,
+      "timestamp": "2026-07-07T10:53:00",
+      "cameraId": "CAM-013"
+    },
+    {
+      "id": "DET-0010",
+      "vehicleType": "Bus",
+      "detectedCars": 2,
+      "detectedBikes": 2,
+      "detectedTrucks": 1,
+      "detectedBus": 1,
+      "queue": 40,
+      "waitingTime": 9.6,
+      "confidence": 84.7,
+      "timestamp": "2026-07-07T10:25:00",
+      "cameraId": "CAM-016"
+    },
+    {
+      "id": "DET-0011",
+      "vehicleType": "Bus",
+      "detectedCars": 1,
+      "detectedBikes": 2,
+      "detectedTrucks": 1,
+      "detectedBus": 0,
+      "queue": 17,
+      "waitingTime": 6.4,
+      "confidence": 90.8,
+      "timestamp": "2026-07-07T10:50:00",
+      "cameraId": "CAM-026"
+    },
+    {
+      "id": "DET-0012",
+      "vehicleType": "Truck",
+      "detectedCars": 0,
+      "detectedBikes": 2,
+      "detectedTrucks": 2,
+      "detectedBus": 0,
+      "queue": 8,
+      "waitingTime": 5.8,
+      "confidence": 89.3,
+      "timestamp": "2026-07-07T10:49:00",
+      "cameraId": "CAM-023"
+    }
+  ],
+  "summary": {
+    "totalDetected": 58,
+    "avgConfidence": 91.2,
+    "avgQueue": 41.5,
+    "avgWaitingTime": 6.2
+  }
+}

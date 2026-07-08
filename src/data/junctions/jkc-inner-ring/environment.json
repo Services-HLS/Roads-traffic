@@ -1,0 +1,11 @@
+{
+  "noise": 94.5,
+  "airQuality": 253,
+  "co2": 150.2,
+  "fuelConsumption": 65,
+  "idleTime": 6.8,
+  "carbonEmission": 150.2,
+  "pm25": 77.8,
+  "humidity": 69.8,
+  "temperature": 30.5
+}

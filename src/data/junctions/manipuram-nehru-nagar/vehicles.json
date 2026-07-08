@@ -1,0 +1,51 @@
+{
+  "classifications": [
+    {
+      "type": "Cars",
+      "count": 535,
+      "weight": 42
+    },
+    {
+      "type": "Motorcycles",
+      "count": 324,
+      "weight": 28
+    },
+    {
+      "type": "Auto Rickshaw",
+      "count": 136,
+      "weight": 12
+    },
+    {
+      "type": "Bus",
+      "count": 69,
+      "weight": 5
+    },
+    {
+      "type": "Truck",
+      "count": 46,
+      "weight": 4
+    },
+    {
+      "type": "LCV",
+      "count": 39,
+      "weight": 3
+    },
+    {
+      "type": "Emergency",
+      "count": 6,
+      "weight": 0.5
+    },
+    {
+      "type": "Cycle",
+      "count": 46,
+      "weight": 4
+    },
+    {
+      "type": "Pedestrian",
+      "count": 20,
+      "weight": 1.5
+    }
+  ],
+  "totalCount": 1221,
+  "pedestrianCount": 20
+}

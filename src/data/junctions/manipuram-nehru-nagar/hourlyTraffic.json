@@ -1,0 +1,245 @@
+{
+  "hours": [
+    {
+      "hour": "00:00",
+      "vehicles": 272,
+      "avgSpeed": 45.9,
+      "delay": 0.1,
+      "queue": 0,
+      "distance": 1.38,
+      "freeFlowTime": 1.7,
+      "travelTime": 1.8
+    },
+    {
+      "hour": "01:00",
+      "vehicles": 274,
+      "avgSpeed": 43.8,
+      "delay": 0.2,
+      "queue": 0,
+      "distance": 1.3,
+      "freeFlowTime": 1.6,
+      "travelTime": 1.8
+    },
+    {
+      "hour": "02:00",
+      "vehicles": 265,
+      "avgSpeed": 44.9,
+      "delay": 0.2,
+      "queue": 0,
+      "distance": 1.09,
+      "freeFlowTime": 1.3,
+      "travelTime": 1.5
+    },
+    {
+      "hour": "03:00",
+      "vehicles": 305,
+      "avgSpeed": 39.4,
+      "delay": 0.3,
+      "queue": 0,
+      "distance": 0.9,
+      "freeFlowTime": 1.1,
+      "travelTime": 1.4
+    },
+    {
+      "hour": "04:00",
+      "vehicles": 279,
+      "avgSpeed": 41.7,
+      "delay": 0.3,
+      "queue": 0,
+      "distance": 1.35,
+      "freeFlowTime": 1.6,
+      "travelTime": 1.9
+    },
+    {
+      "hour": "05:00",
+      "vehicles": 379,
+      "avgSpeed": 34.4,
+      "delay": 0.4,
+      "queue": 1,
+      "distance": 0.83,
+      "freeFlowTime": 1,
+      "travelTime": 1.4
+    },
+    {
+      "hour": "06:00",
+      "vehicles": 416,
+      "avgSpeed": 35.8,
+      "delay": 0.5,
+      "queue": 0,
+      "distance": 1.03,
+      "freeFlowTime": 1.2,
+      "travelTime": 1.7
+    },
+    {
+      "hour": "07:00",
+      "vehicles": 1591,
+      "avgSpeed": 8,
+      "delay": 6.1,
+      "queue": 70,
+      "distance": 0.97,
+      "freeFlowTime": 1.2,
+      "travelTime": 7.3
+    },
+    {
+      "hour": "08:00",
+      "vehicles": 1726,
+      "avgSpeed": 8,
+      "delay": 6,
+      "queue": 75,
+      "distance": 0.96,
+      "freeFlowTime": 1.2,
+      "travelTime": 7.2
+    },
+    {
+      "hour": "09:00",
+      "vehicles": 1332,
+      "avgSpeed": 8,
+      "delay": 7.5,
+      "queue": 51,
+      "distance": 1.18,
+      "freeFlowTime": 1.4,
+      "travelTime": 8.9
+    },
+    {
+      "hour": "10:00",
+      "vehicles": 1554,
+      "avgSpeed": 8,
+      "delay": 6.2,
+      "queue": 70,
+      "distance": 0.98,
+      "freeFlowTime": 1.2,
+      "travelTime": 7.4
+    },
+    {
+      "hour": "11:00",
+      "vehicles": 1137,
+      "avgSpeed": 8,
+      "delay": 6.9,
+      "queue": 42,
+      "distance": 1.09,
+      "freeFlowTime": 1.3,
+      "travelTime": 8.2
+    },
+    {
+      "hour": "12:00",
+      "vehicles": 1222,
+      "avgSpeed": 8,
+      "delay": 7.6,
+      "queue": 52,
+      "distance": 1.2,
+      "freeFlowTime": 1.4,
+      "travelTime": 9
+    },
+    {
+      "hour": "13:00",
+      "vehicles": 1262,
+      "avgSpeed": 8,
+      "delay": 5.7,
+      "queue": 49,
+      "distance": 0.9,
+      "freeFlowTime": 1.1,
+      "travelTime": 6.8
+    },
+    {
+      "hour": "14:00",
+      "vehicles": 1180,
+      "avgSpeed": 8,
+      "delay": 8.4,
+      "queue": 46,
+      "distance": 1.33,
+      "freeFlowTime": 1.6,
+      "travelTime": 10
+    },
+    {
+      "hour": "15:00",
+      "vehicles": 1080,
+      "avgSpeed": 8,
+      "delay": 7.8,
+      "queue": 39,
+      "distance": 1.24,
+      "freeFlowTime": 1.5,
+      "travelTime": 9.3
+    },
+    {
+      "hour": "16:00",
+      "vehicles": 1421,
+      "avgSpeed": 8,
+      "delay": 7.3,
+      "queue": 55,
+      "distance": 1.16,
+      "freeFlowTime": 1.4,
+      "travelTime": 8.7
+    },
+    {
+      "hour": "17:00",
+      "vehicles": 1540,
+      "avgSpeed": 8,
+      "delay": 8.2,
+      "queue": 63,
+      "distance": 1.3,
+      "freeFlowTime": 1.6,
+      "travelTime": 9.8
+    },
+    {
+      "hour": "18:00",
+      "vehicles": 1892,
+      "avgSpeed": 8,
+      "delay": 7,
+      "queue": 81,
+      "distance": 1.11,
+      "freeFlowTime": 1.3,
+      "travelTime": 8.3
+    },
+    {
+      "hour": "19:00",
+      "vehicles": 1773,
+      "avgSpeed": 8,
+      "delay": 7.3,
+      "queue": 82,
+      "distance": 1.16,
+      "freeFlowTime": 1.4,
+      "travelTime": 8.7
+    },
+    {
+      "hour": "20:00",
+      "vehicles": 1934,
+      "avgSpeed": 8,
+      "delay": 5.1,
+      "queue": 88,
+      "distance": 0.82,
+      "freeFlowTime": 1,
+      "travelTime": 6.1
+    },
+    {
+      "hour": "21:00",
+      "vehicles": 646,
+      "avgSpeed": 21,
+      "delay": 2.3,
+      "queue": 11,
+      "distance": 1.36,
+      "freeFlowTime": 1.6,
+      "travelTime": 3.9
+    },
+    {
+      "hour": "22:00",
+      "vehicles": 833,
+      "avgSpeed": 12.4,
+      "delay": 4.9,
+      "queue": 25,
+      "distance": 1.34,
+      "freeFlowTime": 1.6,
+      "travelTime": 6.5
+    },
+    {
+      "hour": "23:00",
+      "vehicles": 694,
+      "avgSpeed": 22.3,
+      "delay": 1.6,
+      "queue": 19,
+      "distance": 1.13,
+      "freeFlowTime": 1.4,
+      "travelTime": 3
+    }
+  ],
+  "laneCapacity": 900
+}

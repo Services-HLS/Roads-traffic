@@ -1,0 +1,106 @@
+{
+  "hospitals": [
+    {
+      "name": "Government General Hospital",
+      "latitude": 16.410607,
+      "longitude": 80.418261,
+      "distance": 427
+    }
+  ],
+  "schools": [
+    {
+      "name": "ZP High School",
+      "latitude": 16.412572,
+      "longitude": 80.420884,
+      "distance": 207
+    }
+  ],
+  "governmentOffices": [
+    {
+      "name": "RTO Office",
+      "latitude": 16.410273,
+      "longitude": 80.421344,
+      "distance": 453
+    }
+  ],
+  "busStops": [
+    {
+      "name": "Main Bus Stop",
+      "latitude": 16.412252,
+      "longitude": 80.417362,
+      "distance": 79
+    }
+  ],
+  "commercialAreas": [
+    {
+      "name": "Market Complex",
+      "latitude": 16.413735,
+      "longitude": 80.418056,
+      "distance": 178
+    }
+  ],
+  "petrolPumps": [
+    {
+      "name": "HP Petrol Pump",
+      "latitude": 16.408047,
+      "longitude": 80.416074,
+      "distance": 213
+    }
+  ],
+  "metroStations": [
+    {
+      "name": "Metro Station Phase 1",
+      "latitude": 16.409277,
+      "longitude": 80.416877,
+      "distance": 761
+    }
+  ],
+  "parking": [
+    {
+      "name": "Municipal Parking",
+      "latitude": 16.411587,
+      "longitude": 80.419474,
+      "distance": 438
+    }
+  ],
+  "signalPoles": [
+    {
+      "name": "Signal Pole A",
+      "latitude": 16.412892,
+      "longitude": 80.418032,
+      "distance": 745
+    }
+  ],
+  "flyovers": [
+    {
+      "name": "Ring Road Flyover",
+      "latitude": 16.406504,
+      "longitude": 80.41948,
+      "distance": 410
+    }
+  ],
+  "pedestrianCrossings": [
+    {
+      "name": "Zebra Crossing North",
+      "latitude": 16.41323,
+      "longitude": 80.418442,
+      "distance": 143
+    }
+  ],
+  "policeStations": [
+    {
+      "name": "Traffic Police Station",
+      "latitude": 16.406194,
+      "longitude": 80.418384,
+      "distance": 297
+    }
+  ],
+  "fireStations": [
+    {
+      "name": "Fire Station Guntur",
+      "latitude": 16.410595,
+      "longitude": 80.422846,
+      "distance": 540
+    }
+  ]
+}

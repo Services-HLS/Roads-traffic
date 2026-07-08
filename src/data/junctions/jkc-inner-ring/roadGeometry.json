@@ -1,0 +1,165 @@
+{
+  "arms": [
+    {
+      "direction": "North",
+      "coordinates": [
+        [
+          16.3387,
+          80.421
+        ],
+        [
+          16.342869,
+          80.421
+        ],
+        [
+          16.347039,
+          80.421
+        ]
+      ],
+      "lanes": 2,
+      "oneWay": true
+    },
+    {
+      "direction": "South",
+      "coordinates": [
+        [
+          16.3387,
+          80.421
+        ],
+        [
+          16.332872,
+          80.421
+        ],
+        [
+          16.327043,
+          80.421
+        ]
+      ],
+      "lanes": 2,
+      "oneWay": false
+    },
+    {
+      "direction": "East",
+      "coordinates": [
+        [
+          16.3387,
+          80.421
+        ],
+        [
+          16.3387,
+          80.42855
+        ],
+        [
+          16.3387,
+          80.4361
+        ]
+      ],
+      "lanes": 2,
+      "oneWay": false
+    },
+    {
+      "direction": "West",
+      "coordinates": [
+        [
+          16.3387,
+          80.421
+        ],
+        [
+          16.3387,
+          80.416143
+        ],
+        [
+          16.3387,
+          80.411287
+        ]
+      ],
+      "lanes": 2,
+      "oneWay": true
+    }
+  ],
+  "nearbyRoads": [
+    {
+      "name": "Connecting Road 1",
+      "coordinates": [
+        [
+          16.34049,
+          80.423044
+        ],
+        [
+          16.340541,
+          80.419367
+        ]
+      ]
+    },
+    {
+      "name": "Connecting Road 2",
+      "coordinates": [
+        [
+          16.337361,
+          80.419036
+        ],
+        [
+          16.340343,
+          80.421232
+        ]
+      ]
+    },
+    {
+      "name": "Connecting Road 3",
+      "coordinates": [
+        [
+          16.337559,
+          80.419972
+        ],
+        [
+          16.337385,
+          80.423111
+        ]
+      ]
+    },
+    {
+      "name": "Connecting Road 4",
+      "coordinates": [
+        [
+          16.340798,
+          80.420445
+        ],
+        [
+          16.34106,
+          80.423435
+        ]
+      ]
+    },
+    {
+      "name": "Connecting Road 5",
+      "coordinates": [
+        [
+          16.338719,
+          80.421252
+        ],
+        [
+          16.339828,
+          80.421784
+        ]
+      ]
+    },
+    {
+      "name": "Connecting Road 6",
+      "coordinates": [
+        [
+          16.338027,
+          80.422723
+        ],
+        [
+          16.336472,
+          80.423241
+        ]
+      ]
+    }
+  ],
+  "center": {
+    "latitude": 16.3387,
+    "longitude": 80.421
+  },
+  "radiusMeters": 300
+}

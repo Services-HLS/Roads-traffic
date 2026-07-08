@@ -1,0 +1,1024 @@
+{
+  "7days": [
+    {
+      "date": "2026-06-30",
+      "avgVehicles": 994,
+      "avgSpeed": 32.4,
+      "avgDelay": 18.4,
+      "congestionIndex": 124.2,
+      "peakHour": "08:00"
+    },
+    {
+      "date": "2026-07-01",
+      "avgVehicles": 897,
+      "avgSpeed": 32,
+      "avgDelay": 14.5,
+      "congestionIndex": 139.6,
+      "peakHour": "08:00"
+    },
+    {
+      "date": "2026-07-02",
+      "avgVehicles": 1134,
+      "avgSpeed": 40.6,
+      "avgDelay": 11.9,
+      "congestionIndex": 119.6,
+      "peakHour": "18:00"
+    },
+    {
+      "date": "2026-07-03",
+      "avgVehicles": 830,
+      "avgSpeed": 37.3,
+      "avgDelay": 14.6,
+      "congestionIndex": 145.5,
+      "peakHour": "08:00"
+    },
+    {
+      "date": "2026-07-04",
+      "avgVehicles": 728,
+      "avgSpeed": 38.8,
+      "avgDelay": 11.2,
+      "congestionIndex": 143.9,
+      "peakHour": "18:00"
+    },
+    {
+      "date": "2026-07-05",
+      "avgVehicles": 1050,
+      "avgSpeed": 49.4,
+      "avgDelay": 5,
+      "congestionIndex": 116.7,
+      "peakHour": "08:00"
+    },
+    {
+      "date": "2026-07-06",
+      "avgVehicles": 1000,
+      "avgSpeed": 32.7,
+      "avgDelay": 5.4,
+      "congestionIndex": 124,
+      "peakHour": "17:00"
+    }
+  ],
+  "30days": [
+    {
+      "date": "2026-06-07",
+      "avgVehicles": 1013,
+      "avgSpeed": 36.7,
+      "avgDelay": 7.9,
+      "congestionIndex": 114.5,
+      "peakHour": "09:00"
+    },
+    {
+      "date": "2026-06-08",
+      "avgVehicles": 901,
+      "avgSpeed": 35.9,
+      "avgDelay": 19.3,
+      "congestionIndex": 127.2,
+      "peakHour": "17:00"
+    },
+    {
+      "date": "2026-06-09",
+      "avgVehicles": 923,
+      "avgSpeed": 33,
+      "avgDelay": 2.6,
+      "congestionIndex": 99.9,
+      "peakHour": "09:00"
+    },
+    {
+      "date": "2026-06-10",
+      "avgVehicles": 1029,
+      "avgSpeed": 35.7,
+      "avgDelay": 18.7,
+      "congestionIndex": 103,
+      "peakHour": "17:00"
+    },
+    {
+      "date": "2026-06-11",
+      "avgVehicles": 1121,
+      "avgSpeed": 42.9,
+      "avgDelay": 18.9,
+      "congestionIndex": 111.2,
+      "peakHour": "18:00"
+    },
+    {
+      "date": "2026-06-12",
+      "avgVehicles": 901,
+      "avgSpeed": 29,
+      "avgDelay": 4,
+      "congestionIndex": 111.4,
+      "peakHour": "09:00"
+    },
+    {
+      "date": "2026-06-13",
+      "avgVehicles": 648,
+      "avgSpeed": 48.2,
+      "avgDelay": 9.3,
+      "congestionIndex": 138.3,
+      "peakHour": "18:00"
+    },
+    {
+      "date": "2026-06-14",
+      "avgVehicles": 1037,
+      "avgSpeed": 34.7,
+      "avgDelay": 18.5,
+      "congestionIndex": 134.7,
+      "peakHour": "08:00"
+    },
+    {
+      "date": "2026-06-15",
+      "avgVehicles": 894,
+      "avgSpeed": 33.8,
+      "avgDelay": 15,
+      "congestionIndex": 101.4,
+      "peakHour": "18:00"
+    },
+    {
+      "date": "2026-06-16",
+      "avgVehicles": 1031,
+      "avgSpeed": 44.9,
+      "avgDelay": 3.9,
+      "congestionIndex": 105.3,
+      "peakHour": "18:00"
+    },
+    {
+      "date": "2026-06-17",
+      "avgVehicles": 1012,
+      "avgSpeed": 46.5,
+      "avgDelay": 17.7,
+      "congestionIndex": 113.7,
+      "peakHour": "09:00"
+    },
+    {
+      "date": "2026-06-18",
+      "avgVehicles": 1131,
+      "avgSpeed": 41.2,
+      "avgDelay": 8,
+      "congestionIndex": 101.2,
+      "peakHour": "09:00"
+    },
+    {
+      "date": "2026-06-19",
+      "avgVehicles": 890,
+      "avgSpeed": 41.6,
+      "avgDelay": 3.4,
+      "congestionIndex": 135.7,
+      "peakHour": "18:00"
+    },
+    {
+      "date": "2026-06-20",
+      "avgVehicles": 682,
+      "avgSpeed": 29.6,
+      "avgDelay": 9,
+      "congestionIndex": 136.5,
+      "peakHour": "08:00"
+    },
+    {
+      "date": "2026-06-21",
+      "avgVehicles": 911,
+      "avgSpeed": 34.7,
+      "avgDelay": 13.9,
+      "congestionIndex": 120.6,
+      "peakHour": "17:00"
+    },
+    {
+      "date": "2026-06-22",
+      "avgVehicles": 953,
+      "avgSpeed": 42.9,
+      "avgDelay": 16.7,
+      "congestionIndex": 104.7,
+      "peakHour": "09:00"
+    },
+    {
+      "date": "2026-06-23",
+      "avgVehicles": 1034,
+      "avgSpeed": 34.7,
+      "avgDelay": 4.6,
+      "congestionIndex": 131.7,
+      "peakHour": "18:00"
+    },
+    {
+      "date": "2026-06-24",
+      "avgVehicles": 901,
+      "avgSpeed": 33.2,
+      "avgDelay": 13.9,
+      "congestionIndex": 117.8,
+      "peakHour": "17:00"
+    },
+    {
+      "date": "2026-06-25",
+      "avgVehicles": 990,
+      "avgSpeed": 44.1,
+      "avgDelay": 11.8,
+      "congestionIndex": 97.1,
+      "peakHour": "18:00"
+    },
+    {
+      "date": "2026-06-26",
+      "avgVehicles": 780,
+      "avgSpeed": 33.9,
+      "avgDelay": 7.9,
+      "congestionIndex": 116,
+      "peakHour": "17:00"
+    },
+    {
+      "date": "2026-06-27",
+      "avgVehicles": 696,
+      "avgSpeed": 45.5,
+      "avgDelay": 5.8,
+      "congestionIndex": 105.7,
+      "peakHour": "09:00"
+    },
+    {
+      "date": "2026-06-28",
+      "avgVehicles": 1039,
+      "avgSpeed": 30.2,
+      "avgDelay": 13.7,
+      "congestionIndex": 137.2,
+      "peakHour": "09:00"
+    },
+    {
+      "date": "2026-06-29",
+      "avgVehicles": 1031,
+      "avgSpeed": 45.5,
+      "avgDelay": 14.7,
+      "congestionIndex": 125.9,
+      "peakHour": "18:00"
+    },
+    {
+      "date": "2026-06-30",
+      "avgVehicles": 981,
+      "avgSpeed": 30.3,
+      "avgDelay": 4.3,
+      "congestionIndex": 126.5,
+      "peakHour": "17:00"
+    },
+    {
+      "date": "2026-07-01",
+      "avgVehicles": 894,
+      "avgSpeed": 36.6,
+      "avgDelay": 11.2,
+      "congestionIndex": 95.3,
+      "peakHour": "09:00"
+    },
+    {
+      "date": "2026-07-02",
+      "avgVehicles": 1137,
+      "avgSpeed": 37.4,
+      "avgDelay": 4.2,
+      "congestionIndex": 145.6,
+      "peakHour": "18:00"
+    },
+    {
+      "date": "2026-07-03",
+      "avgVehicles": 813,
+      "avgSpeed": 35.6,
+      "avgDelay": 13.5,
+      "congestionIndex": 100.8,
+      "peakHour": "17:00"
+    },
+    {
+      "date": "2026-07-04",
+      "avgVehicles": 753,
+      "avgSpeed": 45.4,
+      "avgDelay": 8.2,
+      "congestionIndex": 145.7,
+      "peakHour": "18:00"
+    },
+    {
+      "date": "2026-07-05",
+      "avgVehicles": 1038,
+      "avgSpeed": 38.6,
+      "avgDelay": 7.7,
+      "congestionIndex": 144,
+      "peakHour": "18:00"
+    },
+    {
+      "date": "2026-07-06",
+      "avgVehicles": 1070,
+      "avgSpeed": 31.1,
+      "avgDelay": 17.6,
+      "congestionIndex": 146.1,
+      "peakHour": "08:00"
+    }
+  ],
+  "90days": [
+    {
+      "date": "2026-04-08",
+      "avgVehicles": 933,
+      "avgSpeed": 45.2,
+      "avgDelay": 12.6,
+      "congestionIndex": 97.7,
+      "peakHour": "17:00"
+    },
+    {
+      "date": "2026-04-09",
+      "avgVehicles": 983,
+      "avgSpeed": 37.1,
+      "avgDelay": 17,
+      "congestionIndex": 103.8,
+      "peakHour": "18:00"
+    },
+    {
+      "date": "2026-04-10",
+      "avgVehicles": 751,
+      "avgSpeed": 35.5,
+      "avgDelay": 19.8,
+      "congestionIndex": 97.9,
+      "peakHour": "17:00"
+    },
+    {
+      "date": "2026-04-11",
+      "avgVehicles": 675,
+      "avgSpeed": 43.9,
+      "avgDelay": 18.5,
+      "congestionIndex": 136.3,
+      "peakHour": "08:00"
+    },
+    {
+      "date": "2026-04-12",
+      "avgVehicles": 911,
+      "avgSpeed": 31.4,
+      "avgDelay": 5.6,
+      "congestionIndex": 148.9,
+      "peakHour": "17:00"
+    },
+    {
+      "date": "2026-04-13",
+      "avgVehicles": 966,
+      "avgSpeed": 31.9,
+      "avgDelay": 3.5,
+      "congestionIndex": 117,
+      "peakHour": "08:00"
+    },
+    {
+      "date": "2026-04-14",
+      "avgVehicles": 983,
+      "avgSpeed": 41.8,
+      "avgDelay": 14.8,
+      "congestionIndex": 96.8,
+      "peakHour": "18:00"
+    },
+    {
+      "date": "2026-04-15",
+      "avgVehicles": 990,
+      "avgSpeed": 47.8,
+      "avgDelay": 15,
+      "congestionIndex": 137.3,
+      "peakHour": "09:00"
+    },
+    {
+      "date": "2026-04-16",
+      "avgVehicles": 1026,
+      "avgSpeed": 41,
+      "avgDelay": 17.6,
+      "congestionIndex": 118.8,
+      "peakHour": "17:00"
+    },
+    {
+      "date": "2026-04-17",
+      "avgVehicles": 865,
+      "avgSpeed": 36.6,
+      "avgDelay": 15.6,
+      "congestionIndex": 123,
+      "peakHour": "18:00"
+    },
+    {
+      "date": "2026-04-18",
+      "avgVehicles": 696,
+      "avgSpeed": 28.9,
+      "avgDelay": 5.2,
+      "congestionIndex": 102.6,
+      "peakHour": "09:00"
+    },
+    {
+      "date": "2026-04-19",
+      "avgVehicles": 933,
+      "avgSpeed": 39.7,
+      "avgDelay": 3.5,
+      "congestionIndex": 140.2,
+      "peakHour": "09:00"
+    },
+    {
+      "date": "2026-04-20",
+      "avgVehicles": 903,
+      "avgSpeed": 45.2,
+      "avgDelay": 18.9,
+      "congestionIndex": 136.8,
+      "peakHour": "17:00"
+    },
+    {
+      "date": "2026-04-21",
+      "avgVehicles": 939,
+      "avgSpeed": 30,
+      "avgDelay": 12.5,
+      "congestionIndex": 133,
+      "peakHour": "17:00"
+    },
+    {
+      "date": "2026-04-22",
+      "avgVehicles": 922,
+      "avgSpeed": 38.4,
+      "avgDelay": 7.4,
+      "congestionIndex": 121,
+      "peakHour": "18:00"
+    },
+    {
+      "date": "2026-04-23",
+      "avgVehicles": 1064,
+      "avgSpeed": 45.4,
+      "avgDelay": 14.5,
+      "congestionIndex": 118.1,
+      "peakHour": "18:00"
+    },
+    {
+      "date": "2026-04-24",
+      "avgVehicles": 798,
+      "avgSpeed": 32.3,
+      "avgDelay": 5.9,
+      "congestionIndex": 117.7,
+      "peakHour": "17:00"
+    },
+    {
+      "date": "2026-04-25",
+      "avgVehicles": 651,
+      "avgSpeed": 33.4,
+      "avgDelay": 6.3,
+      "congestionIndex": 145.7,
+      "peakHour": "08:00"
+    },
+    {
+      "date": "2026-04-26",
+      "avgVehicles": 901,
+      "avgSpeed": 33.6,
+      "avgDelay": 17.1,
+      "congestionIndex": 99.9,
+      "peakHour": "09:00"
+    },
+    {
+      "date": "2026-04-27",
+      "avgVehicles": 1056,
+      "avgSpeed": 48.7,
+      "avgDelay": 14.5,
+      "congestionIndex": 145.8,
+      "peakHour": "08:00"
+    },
+    {
+      "date": "2026-04-28",
+      "avgVehicles": 1064,
+      "avgSpeed": 33,
+      "avgDelay": 14.4,
+      "congestionIndex": 143.9,
+      "peakHour": "18:00"
+    },
+    {
+      "date": "2026-04-29",
+      "avgVehicles": 1045,
+      "avgSpeed": 37.9,
+      "avgDelay": 17.3,
+      "congestionIndex": 100,
+      "peakHour": "18:00"
+    },
+    {
+      "date": "2026-04-30",
+      "avgVehicles": 1132,
+      "avgSpeed": 36.9,
+      "avgDelay": 12.1,
+      "congestionIndex": 111.5,
+      "peakHour": "18:00"
+    },
+    {
+      "date": "2026-05-01",
+      "avgVehicles": 805,
+      "avgSpeed": 45,
+      "avgDelay": 11.4,
+      "congestionIndex": 125.6,
+      "peakHour": "09:00"
+    },
+    {
+      "date": "2026-05-02",
+      "avgVehicles": 692,
+      "avgSpeed": 42.1,
+      "avgDelay": 12.9,
+      "congestionIndex": 137.8,
+      "peakHour": "08:00"
+    },
+    {
+      "date": "2026-05-03",
+      "avgVehicles": 959,
+      "avgSpeed": 35.6,
+      "avgDelay": 9.5,
+      "congestionIndex": 96.4,
+      "peakHour": "09:00"
+    },
+    {
+      "date": "2026-05-04",
+      "avgVehicles": 980,
+      "avgSpeed": 37.4,
+      "avgDelay": 18.1,
+      "congestionIndex": 116.9,
+      "peakHour": "09:00"
+    },
+    {
+      "date": "2026-05-05",
+      "avgVehicles": 996,
+      "avgSpeed": 47.9,
+      "avgDelay": 17.1,
+      "congestionIndex": 121.9,
+      "peakHour": "18:00"
+    },
+    {
+      "date": "2026-05-06",
+      "avgVehicles": 905,
+      "avgSpeed": 48.4,
+      "avgDelay": 2.9,
+      "congestionIndex": 119.7,
+      "peakHour": "08:00"
+    },
+    {
+      "date": "2026-05-07",
+      "avgVehicles": 993,
+      "avgSpeed": 31.5,
+      "avgDelay": 11.3,
+      "congestionIndex": 98.9,
+      "peakHour": "08:00"
+    },
+    {
+      "date": "2026-05-08",
+      "avgVehicles": 907,
+      "avgSpeed": 32.4,
+      "avgDelay": 10.7,
+      "congestionIndex": 106.7,
+      "peakHour": "17:00"
+    },
+    {
+      "date": "2026-05-09",
+      "avgVehicles": 666,
+      "avgSpeed": 29.5,
+      "avgDelay": 4,
+      "congestionIndex": 120.7,
+      "peakHour": "17:00"
+    },
+    {
+      "date": "2026-05-10",
+      "avgVehicles": 1061,
+      "avgSpeed": 47.3,
+      "avgDelay": 13.7,
+      "congestionIndex": 112.7,
+      "peakHour": "09:00"
+    },
+    {
+      "date": "2026-05-11",
+      "avgVehicles": 969,
+      "avgSpeed": 44.1,
+      "avgDelay": 17.2,
+      "congestionIndex": 112.6,
+      "peakHour": "17:00"
+    },
+    {
+      "date": "2026-05-12",
+      "avgVehicles": 1052,
+      "avgSpeed": 50,
+      "avgDelay": 7.2,
+      "congestionIndex": 134.5,
+      "peakHour": "09:00"
+    },
+    {
+      "date": "2026-05-13",
+      "avgVehicles": 973,
+      "avgSpeed": 48.3,
+      "avgDelay": 19.6,
+      "congestionIndex": 114.1,
+      "peakHour": "18:00"
+    },
+    {
+      "date": "2026-05-14",
+      "avgVehicles": 1000,
+      "avgSpeed": 28.2,
+      "avgDelay": 16.3,
+      "congestionIndex": 148.7,
+      "peakHour": "08:00"
+    },
+    {
+      "date": "2026-05-15",
+      "avgVehicles": 831,
+      "avgSpeed": 28.5,
+      "avgDelay": 12.6,
+      "congestionIndex": 125,
+      "peakHour": "09:00"
+    },
+    {
+      "date": "2026-05-16",
+      "avgVehicles": 620,
+      "avgSpeed": 47,
+      "avgDelay": 5,
+      "congestionIndex": 120.8,
+      "peakHour": "17:00"
+    },
+    {
+      "date": "2026-05-17",
+      "avgVehicles": 1045,
+      "avgSpeed": 40.2,
+      "avgDelay": 4.1,
+      "congestionIndex": 139.5,
+      "peakHour": "18:00"
+    },
+    {
+      "date": "2026-05-18",
+      "avgVehicles": 936,
+      "avgSpeed": 38.2,
+      "avgDelay": 9.3,
+      "congestionIndex": 118.9,
+      "peakHour": "17:00"
+    },
+    {
+      "date": "2026-05-19",
+      "avgVehicles": 1050,
+      "avgSpeed": 41.1,
+      "avgDelay": 14.7,
+      "congestionIndex": 104.7,
+      "peakHour": "18:00"
+    },
+    {
+      "date": "2026-05-20",
+      "avgVehicles": 968,
+      "avgSpeed": 46.6,
+      "avgDelay": 15.1,
+      "congestionIndex": 120.5,
+      "peakHour": "09:00"
+    },
+    {
+      "date": "2026-05-21",
+      "avgVehicles": 1146,
+      "avgSpeed": 34.8,
+      "avgDelay": 18.2,
+      "congestionIndex": 139.2,
+      "peakHour": "08:00"
+    },
+    {
+      "date": "2026-05-22",
+      "avgVehicles": 764,
+      "avgSpeed": 44,
+      "avgDelay": 14.7,
+      "congestionIndex": 101.4,
+      "peakHour": "08:00"
+    },
+    {
+      "date": "2026-05-23",
+      "avgVehicles": 647,
+      "avgSpeed": 48.4,
+      "avgDelay": 17.7,
+      "congestionIndex": 135.5,
+      "peakHour": "09:00"
+    },
+    {
+      "date": "2026-05-24",
+      "avgVehicles": 931,
+      "avgSpeed": 34.9,
+      "avgDelay": 11.5,
+      "congestionIndex": 121.4,
+      "peakHour": "17:00"
+    },
+    {
+      "date": "2026-05-25",
+      "avgVehicles": 1052,
+      "avgSpeed": 47.2,
+      "avgDelay": 20,
+      "congestionIndex": 132.1,
+      "peakHour": "09:00"
+    },
+    {
+      "date": "2026-05-26",
+      "avgVehicles": 911,
+      "avgSpeed": 32.5,
+      "avgDelay": 15.7,
+      "congestionIndex": 105,
+      "peakHour": "17:00"
+    },
+    {
+      "date": "2026-05-27",
+      "avgVehicles": 978,
+      "avgSpeed": 28.8,
+      "avgDelay": 17.9,
+      "congestionIndex": 115.8,
+      "peakHour": "09:00"
+    },
+    {
+      "date": "2026-05-28",
+      "avgVehicles": 1124,
+      "avgSpeed": 38.3,
+      "avgDelay": 18,
+      "congestionIndex": 134.2,
+      "peakHour": "18:00"
+    },
+    {
+      "date": "2026-05-29",
+      "avgVehicles": 779,
+      "avgSpeed": 44.2,
+      "avgDelay": 4.4,
+      "congestionIndex": 139,
+      "peakHour": "18:00"
+    },
+    {
+      "date": "2026-05-30",
+      "avgVehicles": 695,
+      "avgSpeed": 28.3,
+      "avgDelay": 16.7,
+      "congestionIndex": 130.9,
+      "peakHour": "17:00"
+    },
+    {
+      "date": "2026-05-31",
+      "avgVehicles": 1050,
+      "avgSpeed": 41.3,
+      "avgDelay": 18,
+      "congestionIndex": 149.7,
+      "peakHour": "17:00"
+    },
+    {
+      "date": "2026-06-01",
+      "avgVehicles": 942,
+      "avgSpeed": 40.3,
+      "avgDelay": 19.9,
+      "congestionIndex": 143.2,
+      "peakHour": "18:00"
+    },
+    {
+      "date": "2026-06-02",
+      "avgVehicles": 1006,
+      "avgSpeed": 36.8,
+      "avgDelay": 17,
+      "congestionIndex": 128.4,
+      "peakHour": "18:00"
+    },
+    {
+      "date": "2026-06-03",
+      "avgVehicles": 1002,
+      "avgSpeed": 31.2,
+      "avgDelay": 13.7,
+      "congestionIndex": 142.3,
+      "peakHour": "17:00"
+    },
+    {
+      "date": "2026-06-04",
+      "avgVehicles": 1042,
+      "avgSpeed": 34.4,
+      "avgDelay": 13.1,
+      "congestionIndex": 118.5,
+      "peakHour": "08:00"
+    },
+    {
+      "date": "2026-06-05",
+      "avgVehicles": 884,
+      "avgSpeed": 30.5,
+      "avgDelay": 16.7,
+      "congestionIndex": 96.7,
+      "peakHour": "09:00"
+    },
+    {
+      "date": "2026-06-06",
+      "avgVehicles": 719,
+      "avgSpeed": 40.1,
+      "avgDelay": 10.2,
+      "congestionIndex": 118.1,
+      "peakHour": "17:00"
+    },
+    {
+      "date": "2026-06-07",
+      "avgVehicles": 950,
+      "avgSpeed": 39.7,
+      "avgDelay": 16.7,
+      "congestionIndex": 149,
+      "peakHour": "18:00"
+    },
+    {
+      "date": "2026-06-08",
+      "avgVehicles": 883,
+      "avgSpeed": 29.3,
+      "avgDelay": 17.7,
+      "congestionIndex": 112.5,
+      "peakHour": "17:00"
+    },
+    {
+      "date": "2026-06-09",
+      "avgVehicles": 1008,
+      "avgSpeed": 45.5,
+      "avgDelay": 10.6,
+      "congestionIndex": 102.5,
+      "peakHour": "09:00"
+    },
+    {
+      "date": "2026-06-10",
+      "avgVehicles": 1066,
+      "avgSpeed": 30.3,
+      "avgDelay": 14.4,
+      "congestionIndex": 115.7,
+      "peakHour": "17:00"
+    },
+    {
+      "date": "2026-06-11",
+      "avgVehicles": 1097,
+      "avgSpeed": 32.7,
+      "avgDelay": 6.5,
+      "congestionIndex": 113.5,
+      "peakHour": "18:00"
+    },
+    {
+      "date": "2026-06-12",
+      "avgVehicles": 803,
+      "avgSpeed": 40.5,
+      "avgDelay": 10.6,
+      "congestionIndex": 110.7,
+      "peakHour": "08:00"
+    },
+    {
+      "date": "2026-06-13",
+      "avgVehicles": 751,
+      "avgSpeed": 43.6,
+      "avgDelay": 17.4,
+      "congestionIndex": 117.9,
+      "peakHour": "18:00"
+    },
+    {
+      "date": "2026-06-14",
+      "avgVehicles": 935,
+      "avgSpeed": 45.1,
+      "avgDelay": 16.9,
+      "congestionIndex": 115.4,
+      "peakHour": "09:00"
+    },
+    {
+      "date": "2026-06-15",
+      "avgVehicles": 895,
+      "avgSpeed": 29.9,
+      "avgDelay": 12.1,
+      "congestionIndex": 108.3,
+      "peakHour": "09:00"
+    },
+    {
+      "date": "2026-06-16",
+      "avgVehicles": 1051,
+      "avgSpeed": 30,
+      "avgDelay": 10,
+      "congestionIndex": 101.3,
+      "peakHour": "09:00"
+    },
+    {
+      "date": "2026-06-17",
+      "avgVehicles": 931,
+      "avgSpeed": 32.1,
+      "avgDelay": 16.2,
+      "congestionIndex": 102.1,
+      "peakHour": "17:00"
+    },
+    {
+      "date": "2026-06-18",
+      "avgVehicles": 1105,
+      "avgSpeed": 36.4,
+      "avgDelay": 8.6,
+      "congestionIndex": 129.8,
+      "peakHour": "18:00"
+    },
+    {
+      "date": "2026-06-19",
+      "avgVehicles": 778,
+      "avgSpeed": 34.8,
+      "avgDelay": 16.4,
+      "congestionIndex": 99.7,
+      "peakHour": "17:00"
+    },
+    {
+      "date": "2026-06-20",
+      "avgVehicles": 631,
+      "avgSpeed": 31.6,
+      "avgDelay": 5.1,
+      "congestionIndex": 126,
+      "peakHour": "17:00"
+    },
+    {
+      "date": "2026-06-21",
+      "avgVehicles": 1074,
+      "avgSpeed": 37,
+      "avgDelay": 19.8,
+      "congestionIndex": 108.7,
+      "peakHour": "09:00"
+    },
+    {
+      "date": "2026-06-22",
+      "avgVehicles": 1022,
+      "avgSpeed": 37.4,
+      "avgDelay": 14.6,
+      "congestionIndex": 118.4,
+      "peakHour": "09:00"
+    },
+    {
+      "date": "2026-06-23",
+      "avgVehicles": 1053,
+      "avgSpeed": 39.6,
+      "avgDelay": 7.3,
+      "congestionIndex": 112.7,
+      "peakHour": "09:00"
+    },
+    {
+      "date": "2026-06-24",
+      "avgVehicles": 1023,
+      "avgSpeed": 48,
+      "avgDelay": 15.7,
+      "congestionIndex": 96.7,
+      "peakHour": "18:00"
+    },
+    {
+      "date": "2026-06-25",
+      "avgVehicles": 975,
+      "avgSpeed": 42.6,
+      "avgDelay": 4.1,
+      "congestionIndex": 123.7,
+      "peakHour": "09:00"
+    },
+    {
+      "date": "2026-06-26",
+      "avgVehicles": 759,
+      "avgSpeed": 36.7,
+      "avgDelay": 2.4,
+      "congestionIndex": 105.4,
+      "peakHour": "09:00"
+    },
+    {
+      "date": "2026-06-27",
+      "avgVehicles": 716,
+      "avgSpeed": 46,
+      "avgDelay": 5.4,
+      "congestionIndex": 128.2,
+      "peakHour": "17:00"
+    },
+    {
+      "date": "2026-06-28",
+      "avgVehicles": 1007,
+      "avgSpeed": 32.1,
+      "avgDelay": 4.8,
+      "congestionIndex": 129.3,
+      "peakHour": "09:00"
+    },
+    {
+      "date": "2026-06-29",
+      "avgVehicles": 975,
+      "avgSpeed": 28.9,
+      "avgDelay": 5.7,
+      "congestionIndex": 146.8,
+      "peakHour": "08:00"
+    },
+    {
+      "date": "2026-06-30",
+      "avgVehicles": 957,
+      "avgSpeed": 48.4,
+      "avgDelay": 10.7,
+      "congestionIndex": 120.5,
+      "peakHour": "18:00"
+    },
+    {
+      "date": "2026-07-01",
+      "avgVehicles": 919,
+      "avgSpeed": 38.6,
+      "avgDelay": 11.3,
+      "congestionIndex": 115.6,
+      "peakHour": "09:00"
+    },
+    {
+      "date": "2026-07-02",
+      "avgVehicles": 1156,
+      "avgSpeed": 46.1,
+      "avgDelay": 10.6,
+      "congestionIndex": 142.9,
+      "peakHour": "08:00"
+    },
+    {
+      "date": "2026-07-03",
+      "avgVehicles": 873,
+      "avgSpeed": 34.4,
+      "avgDelay": 7.9,
+      "congestionIndex": 110.9,
+      "peakHour": "08:00"
+    },
+    {
+      "date": "2026-07-04",
+      "avgVehicles": 652,
+      "avgSpeed": 46.4,
+      "avgDelay": 10.9,
+      "congestionIndex": 139.9,
+      "peakHour": "18:00"
+    },
+    {
+      "date": "2026-07-05",
+      "avgVehicles": 1033,
+      "avgSpeed": 39.8,
+      "avgDelay": 12,
+      "congestionIndex": 104.9,
+      "peakHour": "09:00"
+    },
+    {
+      "date": "2026-07-06",
+      "avgVehicles": 972,
+      "avgSpeed": 40.9,
+      "avgDelay": 9.8,
+      "congestionIndex": 106.3,
+      "peakHour": "17:00"
+    }
+  ]
+}

@@ -1,0 +1,165 @@
+{
+  "total": 14,
+  "working": 14,
+  "offline": 0,
+  "aiEnabled": 12,
+  "anprEnabled": 6,
+  "coveragePercent": 97.7,
+  "healthScore": 91.8,
+  "cameras": [
+    {
+      "id": "CAM-TAD-001",
+      "name": "Camera 1",
+      "latitude": 16.410762,
+      "longitude": 80.419768,
+      "status": "Online",
+      "aiEnabled": true,
+      "anprEnabled": true,
+      "direction": "North",
+      "coverage": 95.6
+    },
+    {
+      "id": "CAM-TAD-002",
+      "name": "Camera 2",
+      "latitude": 16.408926,
+      "longitude": 80.418457,
+      "status": "Online",
+      "aiEnabled": true,
+      "anprEnabled": false,
+      "direction": "North",
+      "coverage": 92.4
+    },
+    {
+      "id": "CAM-TAD-003",
+      "name": "Camera 3",
+      "latitude": 16.40909,
+      "longitude": 80.421045,
+      "status": "Online",
+      "aiEnabled": true,
+      "anprEnabled": false,
+      "direction": "North",
+      "coverage": 92.5
+    },
+    {
+      "id": "CAM-TAD-004",
+      "name": "Camera 4",
+      "latitude": 16.41093,
+      "longitude": 80.419765,
+      "status": "Online",
+      "aiEnabled": true,
+      "anprEnabled": false,
+      "direction": "North",
+      "coverage": 87.9
+    },
+    {
+      "id": "CAM-TAD-005",
+      "name": "Camera 5",
+      "latitude": 16.410116,
+      "longitude": 80.420729,
+      "status": "Online",
+      "aiEnabled": true,
+      "anprEnabled": false,
+      "direction": "North",
+      "coverage": 88.3
+    },
+    {
+      "id": "CAM-TAD-006",
+      "name": "Camera 6",
+      "latitude": 16.409426,
+      "longitude": 80.419173,
+      "status": "Online",
+      "aiEnabled": false,
+      "anprEnabled": false,
+      "direction": "East",
+      "coverage": 87.2
+    },
+    {
+      "id": "CAM-TAD-007",
+      "name": "Camera 7",
+      "latitude": 16.41063,
+      "longitude": 80.420092,
+      "status": "Online",
+      "aiEnabled": true,
+      "anprEnabled": false,
+      "direction": "South",
+      "coverage": 94.4
+    },
+    {
+      "id": "CAM-TAD-008",
+      "name": "Camera 8",
+      "latitude": 16.408652,
+      "longitude": 80.419102,
+      "status": "Online",
+      "aiEnabled": true,
+      "anprEnabled": false,
+      "direction": "North",
+      "coverage": 94.2
+    },
+    {
+      "id": "CAM-TAD-009",
+      "name": "Camera 9",
+      "latitude": 16.408895,
+      "longitude": 80.420228,
+      "status": "Online",
+      "aiEnabled": true,
+      "anprEnabled": true,
+      "direction": "East",
+      "coverage": 97.5
+    },
+    {
+      "id": "CAM-TAD-010",
+      "name": "Camera 10",
+      "latitude": 16.410116,
+      "longitude": 80.418957,
+      "status": "Online",
+      "aiEnabled": true,
+      "anprEnabled": true,
+      "direction": "West",
+      "coverage": 88
+    },
+    {
+      "id": "CAM-TAD-011",
+      "name": "Camera 11",
+      "latitude": 16.411007,
+      "longitude": 80.420769,
+      "status": "Online",
+      "aiEnabled": true,
+      "anprEnabled": true,
+      "direction": "East",
+      "coverage": 87.5
+    },
+    {
+      "id": "CAM-TAD-012",
+      "name": "Camera 12",
+      "latitude": 16.409669,
+      "longitude": 80.419009,
+      "status": "Online",
+      "aiEnabled": true,
+      "anprEnabled": false,
+      "direction": "North",
+      "coverage": 86.3
+    },
+    {
+      "id": "CAM-TAD-013",
+      "name": "Camera 13",
+      "latitude": 16.408727,
+      "longitude": 80.42033,
+      "status": "Online",
+      "aiEnabled": true,
+      "anprEnabled": true,
+      "direction": "South",
+      "coverage": 95.1
+    },
+    {
+      "id": "CAM-TAD-014",
+      "name": "Camera 14",
+      "latitude": 16.410764,
+      "longitude": 80.419353,
+      "status": "Online",
+      "aiEnabled": false,
+      "anprEnabled": true,
+      "direction": "South",
+      "coverage": 96
+    }
+  ]
+}

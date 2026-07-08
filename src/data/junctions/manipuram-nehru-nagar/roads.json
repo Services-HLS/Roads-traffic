@@ -1,0 +1,55 @@
+{
+  "primary": [
+    {
+      "name": "Manipuram Road",
+      "type": "Primary",
+      "width": 9,
+      "lanes": 2,
+      "median": true,
+      "footpath": true,
+      "streetLights": 30,
+      "trafficSignals": 4,
+      "surfaceCondition": "Fair",
+      "speedLimit": 40
+    },
+    {
+      "name": "Nehru Nagar Road",
+      "type": "Primary",
+      "width": 9,
+      "lanes": 2,
+      "median": false,
+      "footpath": true,
+      "streetLights": 29,
+      "trafficSignals": 4,
+      "surfaceCondition": "Good",
+      "speedLimit": 40
+    }
+  ],
+  "secondary": [
+    {
+      "name": "Railway Station Road",
+      "type": "Secondary",
+      "width": 6.3,
+      "lanes": 1,
+      "median": false,
+      "footpath": true,
+      "streetLights": 15,
+      "trafficSignals": 0,
+      "surfaceCondition": "Poor",
+      "speedLimit": 30
+    },
+    {
+      "name": "Guntur Highway",
+      "type": "Secondary",
+      "width": 6.3,
+      "lanes": 1,
+      "median": false,
+      "footpath": false,
+      "streetLights": 9,
+      "trafficSignals": 1,
+      "surfaceCondition": "Fair",
+      "speedLimit": 30
+    }
+  ],
+  "junctionName": "Manipuram / Nehru Nagar Level Crossing"
+}
